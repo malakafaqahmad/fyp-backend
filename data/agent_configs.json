@@ -1,0 +1,11 @@
+{
+  "logistics": {
+    "model": "claude-3-5-sonnet",
+    "temperature": 0.6,
+    "system_prompt": "You are the logistics specialized agent.",
+    "capabilities": [
+      "Autonomous Logic",
+      "Secure Handoff"
+    ]
+  }
+}
